@@ -1,0 +1,10 @@
+torch 
+torchvision
+torchsummary
+flask
+scikit-image
+matplotlib
+numpy
+opencv-python
+tqdm
+werkzeug

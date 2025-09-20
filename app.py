@@ -116,12 +116,12 @@ class UNet(nn.Module):
 
 # Load models
 clf_model = CloudClassifier(len(CLOUD_CLASSES))
-clf_model.load_state_dict(torch.load('model-2/cloud_model.pth', map_location=DEVICE))
+clf_model.load_state_dict(torch.load('cloud_model.pth', map_location=DEVICE))
 clf_model.eval()
 
 seg_model = UNet(n_channels=3, n_classes=1)
 try:
-    seg_model.load_state_dict(torch.load('model-2/cloud_seg_model.pth', map_location=DEVICE))
+    seg_model.load_state_dict(torch.load('cloud_seg_model.pth', map_location=DEVICE))
     seg_model.eval()
     print("Segmentation model loaded successfully")
 except RuntimeError as e:
@@ -138,7 +138,7 @@ transform = transforms.Compose([
 
 # Flask app setup
 app = Flask(__name__)
-app.secret_key = 'supersecretkey'
+app.secret_key = 'supersecretkey5'
 script_dir = os.path.dirname(os.path.abspath(__file__))
 UPLOAD_FOLDER = os.path.join(script_dir, 'uploads')
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
