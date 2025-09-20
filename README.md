@@ -1,8 +1,8 @@
-# StratoVision: Cloud Classification & Segmentation Platform
+# CloudMorph Lens: Cloud Classification & Segmentation Platform
 
 ## Overview
 
-**StratoVision** is a robust, production-ready deep learning platform for automated cloud type classification and segmentation from satellite or aerial imagery. Leveraging state-of-the-art computer vision models (ResNet50 for classification, U-Net for segmentation), StratoVision provides both a Python API and a Flask-based web interface for rapid experimentation, integration, and deployment.
+**CloudMorph Lens** is a robust, production-ready deep learning platform for automated cloud type classification and segmentation from satellite or aerial imagery. Leveraging state-of-the-art computer vision models (ResNet50 for classification, U-Net for segmentation), StratoVision provides both a Python API and a Flask-based web interface for rapid experimentation, integration, and deployment.
 
 ---
 
@@ -161,6 +161,6 @@ This project is licensed under the MIT License.
 
 ## Contact
 
-For questions, support, or enterprise integration, please contact [your.email@company.com](mailto:your.email@company.com).
+For questions, support, or collaboration, please contact [atharvklhare18@gmail.com](atharvklhare18@gmail.com).
 
 ---
